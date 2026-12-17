@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Database-Security-Auditing/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Security-Auditing?style=flat-square&color=gold" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Security-Auditing/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Security-Auditing?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Database-Security-Auditing/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -56,48 +56,48 @@ The global **database security market** is valued at approximately **$7.8 billio
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
+- **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Comprehensive open-source vulnerability and misconfiguration scanner for auditing database container images, Kubernetes manifests, and Terraform IaC definitions before deployment.
 
-- **[HashiCorp Vault](https://github.com/hashicorp/vault)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
+- **[HashiCorp Vault](https://github.com/hashicorp/vault)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
   Industry-standard secrets management platform generating dynamic, short-lived, automatically rotated database credentials with full cryptographic audit logging.
 
-- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered operating system instrumentation and security monitoring framework for auditing database host processes, open sockets, and configuration file integrity.
 
-- **[Teleport (Open-Source Community Edition)](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport (Open-Source Community Edition)](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Open-source identity-aware access proxy supporting PostgreSQL, MySQL, MongoDB, CockroachDB, and Redis with short-lived X.509 certificates and complete query audit logs.
 
-- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub_Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Open-source cloud security posture management (CSPM) tool performing automated CIS, SOC 2, HIPAA, PCI-DSS, and GDPR security audits across AWS RDS, Aurora, DynamoDB, Azure SQL, and Cloud SQL.
 
-- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
+- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub_Stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
   Open-source database DevSecOps and schema change management platform featuring SQL review policies, role-based access control, data masking, and query audit logging.
 
-- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF cloud-native runtime security engine detecting anomalous database container behavior, unexpected shell spawns, and unauthorized file/network access in real time.
 
-- **[Checkov](https://github.com/bridgecrewio/checkov)** [![GitHub stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
+- **[Checkov](https://github.com/bridgecrewio/checkov)** [![GitHub_Stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
   Static code analysis tool for Infrastructure-as-Code (Terraform, CloudFormation, Kubernetes) that catches insecure database configurations, public exposures, and missing encryption before deployment.
 
-- **[MariaDB Audit Plugin](https://github.com/MariaDB/server)** [![GitHub stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
+- **[MariaDB Audit Plugin](https://github.com/MariaDB/server)** [![GitHub_Stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
   Built-in open-source server plugin for MariaDB and MySQL recording user connections, executed queries, table accesses, and failed authentication events in structured logs.
 
-- **[Steampipe](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+- **[Steampipe](https://github.com/turbot/steampipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   Open-source zero-ETL SQL query engine for cloud security posture auditing, enabling instant SQL queries across AWS RDS, Azure SQL, GCP Cloud SQL, and IAM permissions.
 
-- **[Boundary (HashiCorp)](https://github.com/hashicorp/boundary)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
+- **[Boundary (HashiCorp)](https://github.com/hashicorp/boundary)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
   Open-source identity-based access management tool enabling audited, just-in-time sessions to private databases without exposing static passwords or network ports.
 
-- **[pgAudit (PostgreSQL Audit Extension)](https://github.com/pgaudit/pgaudit)** [![GitHub stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
+- **[pgAudit (PostgreSQL Audit Extension)](https://github.com/pgaudit/pgaudit)** [![GitHub_Stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
   Production-grade PostgreSQL extension providing granular session and object-level SQL audit logging required for financial, government, SOC 2, and ISO 27001 compliance.
 
-- **[Acra (Cossack Labs)](https://github.com/cossacklabs/acra)** [![GitHub stars](https://img.shields.io/github/stars/cossacklabs/acra?style=social&color=white)](https://github.com/cossacklabs/acra/stargazers)  
+- **[Acra (Cossack Labs)](https://github.com/cossacklabs/acra)** [![GitHub_Stars](https://img.shields.io/github/stars/cossacklabs/acra?style=social&color=white)](https://github.com/cossacklabs/acra/stargazers)  
   Open-source database security suite and cryptographic proxy featuring an active SQL firewall, intrusion detection, query poisoning defense, and field-level encryption for PostgreSQL and MySQL.
 
-- **[Percona Audit Log Plugin](https://github.com/percona/percona-server)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-server?style=social&color=white)](https://github.com/percona/percona-server/stargazers)  
+- **[Percona Audit Log Plugin](https://github.com/percona/percona-server)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-server?style=social&color=white)](https://github.com/percona/percona-server/stargazers)  
   Open-source audit logging plugin for Percona Server for MySQL providing configurable JSON/XML audit trails, user filtering, and query activity tracking.
 
 ---
