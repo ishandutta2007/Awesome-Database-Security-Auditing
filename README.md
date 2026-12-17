@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Data Safe](https://oracle.com)**  
-
-  Unified cloud database security control center for Oracle databases offering automated security assessments, user risk scoring, activity auditing, sensitive data discovery, and data masking.
-
-
-
-- **[Imperva Data Security Fabric](https://imperva.com)**  
-
-  Enterprise Database Activity Monitoring (DAM) and data protection platform providing real-time query auditing, anomaly detection, SQL injection blocking, and regulatory compliance reporting.
-
-
-
-- **[IBM Security Guardium](https://ibm.com)**  
-
-  Comprehensive data security and compliance platform offering continuous database activity monitoring, vulnerability assessments, automated audit trails, and real-time threat blocking.
-
-
-
-- **[Cyral](https://cyral.com)**  
-
-  Stateless, cloud-native database security and governance plane delivering identity-aware access control, real-time SQL query auditing, and dynamic masking without code or database modifications.
-
-
-
-- **[Veza](https://veza.com)**  
-
-  Identity security and authorization platform mapping effective permissions from identity providers down to individual database tables, roles, and privileges to enforce least privilege.
-
-
-
-- **[StrongDM](https://strongdm.com)**  
-
-  Zero-trust privileged access management (PAM) platform centralizing authentication, authorization, and full query/session replay auditing across relational and NoSQL databases.
-
-
-
-- **[Teleport (Enterprise / Cloud)](https://goteleport.com)**  
-
-  Identity-native infrastructure access platform replacing static database credentials with short-lived certificates, RBAC, and complete SQL/NoSQL session recording.
-
-
-
-- **[Varonis Data Security Platform](https://varonis.com)**  
-
-  Automated data security and DSPM platform monitoring database permissions, sensitive data exposure, and anomalous query behavior across cloud and on-premises data stores.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  AI-powered data intelligence and security platform identifying exposed PII/PHI, over-privileged database accounts, and security posture gaps across structured databases.
-
-
-
-- **[Satori](https://satoricyber.com)**  
-
-  Data Security Platform (DataSecOps) acting as a transparent proxy layer for cloud data warehouses and databases to automate access control, dynamic masking, and audit logging.
+| Product | Description | Company Size (Revenue / Valuation) | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[IBM Security Guardium](https://ibm.com)** | Comprehensive data security and compliance platform offering continuous database activity monitoring, vulnerability assessments, automated audit trails, and real-time threat blocking. | ~$67.54B annual revenue (FY 2025) | ~$25,000+/year (~$2,000+/month, AWS Marketplace / BYOL) | 30-day free trial via AWS Marketplace (Guardium Data Protection / Insights SaaS); 90-day built-in trial for Key Lifecycle Manager |
+| **[Oracle Data Safe](https://oracle.com)** | Unified cloud database security control center for Oracle databases offering automated security assessments, user risk scoring, activity auditing, sensitive data discovery, and data masking. | ~$67.36B annual revenue (FY 2026) | $0/month base (included with OCI databases); paid overage beyond 1M audit records/month per target | Free forever up to 1M audit records/month & 1,000 work requests/month per target database (12-month online retention) |
+| **[Imperva Data Security Fabric](https://imperva.com)** | Enterprise Database Activity Monitoring (DAM) and data protection platform providing real-time query auditing, anomaly detection, SQL injection blocking, and regulatory compliance reporting. | ~$500M annual revenue / $3.6B valuation (acquired by Thales) | ~$25,000+/year (AWS Marketplace Private Offer / BYOL) | No self-serve free tier; custom Proof of Concept (PoC) & guided live demo |
+| **[Varonis Data Security Platform](https://varonis.com)** | Automated data security and DSPM platform monitoring database permissions, sensitive data exposure, and anomalous query behavior across cloud and on-premises data stores. | ~$623.5M annual revenue (FY 2025; ~$716M TTM 2026) | ~$60,000–$88,000/year (~$5,000+/month) median entry contract | No self-serve free tier; Free Risk Assessment (guided PoC with Critical Findings Report) |
+| **[Cyral](https://cyral.com)** | Stateless, cloud-native database security and governance plane delivering identity-aware access control, real-time SQL query auditing, and dynamic masking without code or database modifications. | Acquired by Varonis (~$623.5M parent revenue) | ~$50/identity/month (entry estimate) | No permanent free tier; guided PoC / risk assessment trial via Varonis |
+| **[BigID](https://bigid.com)** | AI-powered data intelligence and security platform identifying exposed PII/PHI, over-privileged database accounts, and security posture gaps across structured databases. | ~$1B–$1.25B valuation (>$100M ARR) | ~$25,000–$100,000+/year (AWS Marketplace / enterprise tiers) | No self-serve free tier; Free Risk Assessment / scoped PoC evaluation |
+| **[Teleport (Enterprise / Cloud)](https://goteleport.com)** | Identity-native infrastructure access platform replacing static database credentials with short-lived certificates, RBAC, and complete SQL/NoSQL session recording. | ~$1.1B valuation (~$25M+ est. ARR) | ~$15/user/resource/month (historical Team tier; now MAU/TPR usage-based) | 14-day free trial of Teleport Enterprise Cloud (full managed cluster; Community Edition free self-hosted) |
+| **[Veza](https://veza.com)** | Identity security and authorization platform mapping effective permissions from identity providers down to individual database tables, roles, and privileges to enforce least privilege. | ~$808M valuation (~$1B ServiceNow acquisition agreement) | ~$25,000+/year (AWS Marketplace Private Offer / per-identity & connector) | No self-serve free tier; guided Proof of Concept (PoC) / pilot evaluation |
+| **[StrongDM](https://strongdm.com)** | Zero-trust privileged access management (PAM) platform centralizing authentication, authorization, and full query/session replay auditing across relational and NoSQL databases. | ~$270M valuation (~$15M–$38M est. ARR; acquired by Delinea) | ~$50–$70/user/month (billed annually, 20-user minimum) | 14-day free trial (full zero-trust PAM evaluation) |
+| **[Satori](https://satoricyber.com)** | Data Security Platform (DataSecOps) acting as a transparent proxy layer for cloud data warehouses and databases to automate access control, dynamic masking, and audit logging. | ~$25.3M total funding (acquired by Commvault in Aug 2025) | ~$95,000/year average (~$25,000+ entry tier) | No self-serve free tier; structured Proof of Concept (PoC) & 30-min guided demo |
 
 
 
