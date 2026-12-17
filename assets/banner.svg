@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Database Security and Auditing Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;130;160" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="170" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;930;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="170;200;170" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (Background) -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" fill="none" opacity="0.35">
+    <path d="M 60 270 Q 300 220 600 265 T 1140 250" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 55 Q 350 90 650 50 T 1140 70" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Shield & Database Accent (Right Side, behind text layer) -->
+  <g transform="translate(1030, 85)" opacity="0.22">
+    <path d="M60 0 L120 24 V70 C120 112 94 146 60 160 C26 146 0 112 0 70 V24 Z" fill="none" stroke="#38bdf8" stroke-width="3">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+    <ellipse cx="60" cy="60" rx="26" ry="9" fill="none" stroke="#34d399" stroke-width="2"/>
+    <path d="M34 60 V95 C34 100 86 100 86 95 V60" fill="none" stroke="#34d399" stroke-width="2"/>
+    <path d="M34 78 C34 83 86 83 86 78" fill="none" stroke="#34d399" stroke-width="2"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g>
+    <rect x="70" y="68" width="180" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+    <text x="160" y="86" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#38bdf8" letter-spacing="1.2">
+      CURATED ECOSYSTEM
+    </text>
+
+    <text x="70" y="142" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="40" font-weight="800" fill="#f8fafc">
+      Awesome Database Security &amp; Auditing
+    </text>
+
+    <text x="70" y="184" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      SaaS Platforms &amp; Open-Source Tools for DAM, SQL Audit Logging &amp; Zero-Trust Access
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(70, 218)">
+      <rect x="0" y="0" width="150" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+      <text x="75" y="19" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#e2e8f0">Database Activity</text>
+
+      <rect x="165" y="0" width="150" height="30" rx="15" fill="#0f172a" stroke="#818cf8" stroke-width="1"/>
+      <text x="240" y="19" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#e2e8f0">SQL Audit Logging</text>
+
+      <rect x="330" y="0" width="150" height="30" rx="15" fill="#0f172a" stroke="#34d399" stroke-width="1"/>
+      <text x="405" y="19" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#e2e8f0">Zero-Trust Proxies</text>
+    </g>
+  </g>
+</svg>
